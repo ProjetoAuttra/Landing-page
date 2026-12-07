@@ -25,9 +25,10 @@ A tela inicial que avisa o que precisa de atenção: O.S. parada há mais de 5 d
 - A oficina conversa com os clientes pelo WhatsApp; orçamentos e contato comercial passam por ele.
 - O sistema roda no navegador, no computador da recepção e no celular do dono, com a mesma conta.
 - Notas de fornecedores chegam em XML e alimentam o estoque.
-- Contratação: o caminho principal é o teste grátis; a demonstração fica como opção pelo WhatsApp. Não há checkout no site.
-- Preço público: dois planos por oficina, com as mesmas funções e usuários ilimitados. Semestral: R$ 42,90/mês, com contrato de 6 meses no cartão de crédito. Mensal: R$ 54,90/mês, sem contrato. Valores ficam em `src/site/config.ts`.
-- Teste grátis: 7 dias com tudo liberado, sem cartão de crédito e sem pagar nada. Sem assinatura depois disso, a oficina continua entrando e vendo os dados, mas não cria nem altera nada. Nada é apagado; ao assinar, tudo volta na hora. Enquanto o app não tem cadastro próprio, o teste começa pelo formulário do site (a equipe cria a conta pelo Admin). Quando o cadastro existir, defina VITE_SIGNUP_URL e todos os botões de teste vão direto para ele.
+- Contratação: o caminho principal é o teste grátis pelo cadastro do app; a demonstração fica como opção pelo formulário. A assinatura e o pagamento acontecem dentro do app (Configurações → Faturamento), cobrados pelo Asaas; não há checkout no site.
+- Preço público: dois planos por oficina, com as mesmas funções e usuários ilimitados. Mensal: R$ 54,90/mês, no Pix, boleto ou cartão. Semestral: R$ 42,90/mês, cobrado R$ 257,40 a cada 6 meses no cartão de crédito. Na página, o valor mensal é o destaque e o total do semestre aparece ao lado da economia; não usar "contrato". Valores ficam em `src/site/config.ts` e precisam bater com o app (PRECOS no back e PLANOS no front).
+- Cobrança: renovação automática; 5 dias de tolerância depois do vencimento, depois só consulta; cancelamento sem multa, vale até o fim do período pago. Detalhes em `public/termos/`.
+- Teste grátis: 7 dias com tudo liberado, sem cartão de crédito e sem pagar nada. Sem assinatura depois disso, a oficina continua entrando e vendo os dados, mas não cria nem altera nada. Nada é apagado; ao assinar, tudo volta na hora. O teste começa no cadastro do app (VITE_SIGNUP_URL).
 - Clientes acessam a plataforma em https://app.auttra.com.br; o site comercial é https://auttra.com.br.
 
 ## Capabilities and Constraints

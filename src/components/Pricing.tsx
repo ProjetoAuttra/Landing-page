@@ -4,6 +4,7 @@ import {
   PLAN_SEMIANNUAL_MONTHS,
   PLAN_SEMIANNUAL_PRICE,
   PLAN_SEMIANNUAL_SAVINGS,
+  PLAN_SEMIANNUAL_TOTAL,
   TRIAL_DAYS,
   formatPrice,
 } from "../site/config";
@@ -29,12 +30,12 @@ const plans: Record<PlanId, { name: string; price: number; terms: string }> = {
   semestral: {
     name: "Semestral",
     price: PLAN_SEMIANNUAL_PRICE,
-    terms: `por oficina, contrato de ${PLAN_SEMIANNUAL_MONTHS} meses no cartão de crédito`,
+    terms: `por oficina. R$ ${formatPrice(PLAN_SEMIANNUAL_TOTAL)} a cada ${PLAN_SEMIANNUAL_MONTHS} meses, no cartão de crédito.`,
   },
   mensal: {
     name: "Mensal",
     price: PLAN_MONTHLY_PRICE,
-    terms: "por oficina, sem contrato",
+    terms: "por oficina. Pix, boleto ou cartão. Cancele quando quiser.",
   },
 };
 
@@ -138,7 +139,7 @@ export function PricingSection() {
             </li>
             <li>
               <b>Assinou, volta na hora</b>
-              <span>Nada é apagado. Ao assinar, tudo volta a funcionar no mesmo momento.</span>
+              <span>Você assina pelo próprio sistema. Nada é apagado: com o pagamento confirmado, tudo volta a funcionar.</span>
             </li>
           </ol>
         </div>

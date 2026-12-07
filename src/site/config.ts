@@ -21,6 +21,8 @@ export const PLAN_SEMIANNUAL_PRICE = 42.9;
 /** Prazo do contrato do plano semestral, em meses. */
 export const PLAN_SEMIANNUAL_MONTHS = 6;
 export const PLAN_MONTHLY_PRICE = 54.9;
+/** O semestral é cobrado de uma vez, no cartão, a cada 6 meses (R$ 257,40). Igual ao app (PRECOS no back). */
+export const PLAN_SEMIANNUAL_TOTAL = Math.round(PLAN_SEMIANNUAL_PRICE * PLAN_SEMIANNUAL_MONTHS * 100) / 100;
 
 /** Dias de teste grátis, com tudo liberado. Depois, sem assinatura, a conta fica só para consulta
  * (vê os dados, não cria nem altera nada). Nada é apagado; ao assinar, tudo volta na hora. */

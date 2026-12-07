@@ -61,7 +61,7 @@ export const appRoutes: RouteInfo[] = [
 // Páginas HTML estáticas em public/, fora do app.
 export const staticRoutes = [
   { path: "/privacidade/", updated: "2026-10-29", priority: 0.2, changefreq: "monthly" as const },
-  { path: "/termos/", updated: "2026-10-29", priority: 0.2, changefreq: "monthly" as const },
+  { path: "/termos/", updated: "2026-12-07", priority: 0.2, changefreq: "monthly" as const },
 ];
 
 export function findRoute(path: string) {

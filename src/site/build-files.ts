@@ -7,6 +7,7 @@ import {
   PLAN_MONTHLY_PRICE,
   PLAN_SEMIANNUAL_MONTHS,
   PLAN_SEMIANNUAL_PRICE,
+  PLAN_SEMIANNUAL_TOTAL,
   SITE_URL,
   TRIAL_DAYS,
   absoluteUrl,
@@ -38,7 +39,7 @@ const facts = [
   `- Acesso para clientes: ${APP_URL_DEFAULT}`,
   `- Contato comercial: e-mail ${CONTACT_EMAIL}`,
   "- Público: oficinas mecânicas no Brasil",
-  `- Preço: dois planos por oficina, com as mesmas funções e usuários ilimitados. Semestral: R$ ${formatPrice(PLAN_SEMIANNUAL_PRICE)} por mês, com contrato de ${PLAN_SEMIANNUAL_MONTHS} meses no cartão de crédito. Mensal: R$ ${formatPrice(PLAN_MONTHLY_PRICE)} por mês, sem contrato`,
+  `- Preço: dois planos por oficina, com as mesmas funções e usuários ilimitados. Mensal: R$ ${formatPrice(PLAN_MONTHLY_PRICE)} por mês, no Pix, boleto ou cartão, cancela quando quiser. Semestral: R$ ${formatPrice(PLAN_SEMIANNUAL_PRICE)} por mês, cobrado R$ ${formatPrice(PLAN_SEMIANNUAL_TOTAL)} a cada ${PLAN_SEMIANNUAL_MONTHS} meses no cartão de crédito. Assinatura e pagamento pelo próprio sistema, com renovação automática`,
   `- Teste grátis: ${TRIAL_DAYS} dias com tudo liberado, sem cartão de crédito e sem pagar nada. Sem assinatura depois do teste, a conta fica só para consulta (vê os dados, não cria nem altera nada). Nada é apagado; ao assinar, tudo volta a funcionar na hora`,
   "- Como começar: teste grátis pelo cadastro do app, ou pedido de demonstração pelo formulário do site",
 ];
@@ -72,7 +73,7 @@ export function buildLlmsTxt() {
     "",
     `- [Conteúdo completo em texto](${SITE_URL}/llms-full.txt): todas as páginas acima em Markdown`,
     `- [Política de Privacidade](${SITE_URL}/privacidade/)`,
-    `- [Termos de Uso](${SITE_URL}/termos/)`,
+    `- [Termos de Uso e da assinatura](${SITE_URL}/termos/)`,
     "",
   ].join("\n");
 }

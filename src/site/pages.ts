@@ -59,7 +59,7 @@ const buyerFaqs: Faq[] = [
   {
     question: "Quanto custa a Auttra?",
     answer:
-      "A Auttra tem dois planos, semestral e mensal, com as mesmas funções e usuários ilimitados, cobrados por mês por oficina. Os valores estão na [seção de preço](/#preco) da página inicial. Antes de assinar, dá para testar 7 dias grátis com tudo liberado, sem cartão de crédito.",
+      "A Auttra tem dois planos, semestral e mensal, com as mesmas funções e usuários ilimitados, com preço mensal por oficina. Os valores estão na [seção de preço](/#preco) da página inicial. Antes de assinar, dá para testar 7 dias grátis com tudo liberado, sem cartão de crédito.",
   },
   {
     question: "Como começo a usar?",
