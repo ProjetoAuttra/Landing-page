@@ -1,4 +1,4 @@
-import { PLAN_MONTHLY_PRICE, PLAN_SEMIANNUAL_MONTHS, PLAN_SEMIANNUAL_PRICE, TRIAL_DAYS, formatPrice } from "./config";
+import { PLAN_MONTHLY_PRICE, PLAN_SEMIANNUAL_MONTHS, PLAN_SEMIANNUAL_PRICE, TRIAL_DAYS, formatPrice, PLAN_SEMIANNUAL_TOTAL, PLAN_SEMIANNUAL_SAVINGS } from "./config";
 import type { Faq } from "./pages";
 
 export const homeMeta = {
@@ -64,7 +64,22 @@ export const homeFaqs: Faq[] = [
   },
   {
     question: "Quanto custa e como funciona a contratação?",
-    answer: `São dois planos, com as mesmas funções e usuários ilimitados: o semestral, por R$ ${formatPrice(PLAN_SEMIANNUAL_PRICE)} por mês com contrato de ${PLAN_SEMIANNUAL_MONTHS} meses no cartão de crédito, e o mensal, por R$ ${formatPrice(PLAN_MONTHLY_PRICE)} por mês, sem contrato. O valor é por oficina. Antes de assinar, você testa ${TRIAL_DAYS} dias grátis com tudo liberado, sem cartão de crédito.`,
+    answer: `São dois planos, com as mesmas funções e usuários ilimitados. O mensal custa R$ ${formatPrice(PLAN_MONTHLY_PRICE)} por mês, no Pix, boleto ou cartão. O semestral sai por R$ ${formatPrice(PLAN_SEMIANNUAL_PRICE)} por mês: são R$ ${formatPrice(PLAN_SEMIANNUAL_TOTAL)} a cada ${PLAN_SEMIANNUAL_MONTHS} meses no cartão de crédito, uma economia de R$ ${formatPrice(PLAN_SEMIANNUAL_SAVINGS)}. O valor é por oficina. Antes de assinar, você testa ${TRIAL_DAYS} dias grátis com tudo liberado, sem cartão de crédito.`,
+  },
+  {
+    question: "Como eu assino e pago?",
+    answer:
+      "Pelo próprio sistema, em Configurações, na parte de Faturamento. No Pix, a assinatura é liberada em poucos segundos; no cartão, na hora; o boleto leva até 3 dias úteis para compensar. A renovação é automática, e a fatura seguinte fica disponível 10 dias antes do vencimento.",
+  },
+  {
+    question: "Posso cancelar quando quiser?",
+    answer:
+      "Sim, sem multa, pelo próprio sistema. Você continua usando até o fim do período que já pagou, e depois a conta fica só para consulta. Nada é apagado: se voltar a assinar, tudo volta a funcionar.",
+  },
+  {
+    question: "E se um pagamento atrasar?",
+    answer:
+      "Você tem 5 dias de tolerância depois do vencimento, com tudo funcionando. Depois disso, a conta fica só para consulta até o pagamento ser confirmado. Nenhum dado é apagado.",
   },
   {
     question: "Como funciona o teste grátis?",
